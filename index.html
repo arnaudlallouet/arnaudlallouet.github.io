@@ -2,82 +2,131 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arnaud Lallouet - AI Researcher</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arnaud Lallouet</title>
+    <meta name="description" content="Arnaud Lallouet, artificial intelligence researcher at Syllogic. Machine learning on graphs, constraint programming and combinatorial optimization.">
+    <link rel="canonical" href="https://arnaudlallouet.github.io/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-brand"><a href="index.html">Arnaud Lallouet</a></div>
-            <ul class="nav-menu">
-                <li><a href="about.html">About</a></li>
-                <li><a href="publications.html">Publications</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <main class="main-content">
-        <section id="hero" class="hero-section">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <h1>Arnaud Lallouet</h1>
-                        <h2>Artificial Intelligence Researcher</h2>
-                        <p class="hero-description">
-                            Exploring the frontiers of machine learning, deep learning, and AI applications 
-                            to solve complex real-world problems.  Content in progress.
-                        </p>
-                    </div>
-                    <div class="hero-image">
-                        <div class="profile-placeholder">
-                            <span>Photo to come</span>
-                        </div>
-                    </div>
-                </div>
+    <div class="page">
+        <header class="intro">
+            <div>
+                <h1>Arnaud Lallouet</h1>
+                <p class="role">Artificial intelligence researcher, <strong>Syllogic</strong></p>
+                <p class="email"><a href="mailto:arnaud.lallouet@gmail.com">arnaud.lallouet@gmail.com</a></p>
             </div>
-        </section>
+            <!-- Petersen graph with a valid 3-colouring: a small solved constraint problem -->
+            <svg class="graph" viewBox="0 0 240 240" role="img" aria-label="A graph coloured with three colours so that no two linked nodes share one">
+                <line x1="120.0" y1="26.0" x2="213.2" y2="93.7"/>
+                <line x1="213.2" y1="93.7" x2="177.6" y2="203.3"/>
+                <line x1="177.6" y1="203.3" x2="62.4" y2="203.3"/>
+                <line x1="62.4" y1="203.3" x2="26.8" y2="93.7"/>
+                <line x1="26.8" y1="93.7" x2="120.0" y2="26.0"/>
+                <line x1="120.0" y1="26.0" x2="120.0" y2="76.0"/>
+                <line x1="213.2" y1="93.7" x2="165.7" y2="109.2"/>
+                <line x1="177.6" y1="203.3" x2="148.2" y2="162.8"/>
+                <line x1="62.4" y1="203.3" x2="91.8" y2="162.8"/>
+                <line x1="26.8" y1="93.7" x2="74.3" y2="109.2"/>
+                <line x1="120.0" y1="76.0" x2="148.2" y2="162.8"/>
+                <line x1="165.7" y1="109.2" x2="91.8" y2="162.8"/>
+                <line x1="148.2" y1="162.8" x2="74.3" y2="109.2"/>
+                <line x1="91.8" y1="162.8" x2="120.0" y2="76.0"/>
+                <line x1="74.3" y1="109.2" x2="165.7" y2="109.2"/>
+                <circle class="a" cx="120.0" cy="26.0" r="10"/>
+                <circle class="b" cx="213.2" cy="93.7" r="10"/>
+                <circle class="a" cx="177.6" cy="203.3" r="10"/>
+                <circle class="b" cx="62.4" cy="203.3" r="10"/>
+                <circle class="c" cx="26.8" cy="93.7" r="10"/>
+                <circle class="b" cx="120.0" cy="76.0" r="10"/>
+                <circle class="c" cx="165.7" cy="109.2" r="10"/>
+                <circle class="c" cx="148.2" cy="162.8" r="10"/>
+                <circle class="a" cx="91.8" cy="162.8" r="10"/>
+                <circle class="a" cx="74.3" cy="109.2" r="10"/>
+            </svg>
+        </header>
 
-        <section class="home-sections">
-            <div class="container">
-                <div class="home-grid">
-                    <div class="home-card">
-                        <h3>About</h3>
-                        <p>Learn about my background, research interests, and academic journey in artificial intelligence.</p>
-                        <a href="about.html" class="card-link">Learn More</a>
-                    </div>
-                    
-                    <div class="home-card">
-                        <h3>Publications</h3>
-                        <p>Explore my research papers, conference presentations, and academic contributions.</p>
-                        <a href="publications.html" class="card-link">View Publications</a>
-                    </div>
-                    
-                    <div class="home-card">
-                        <h3>Blog</h3>
-                        <p>Read my thoughts on AI research, technology trends, and insights from academia.</p>
-                        <a href="blog.html" class="card-link">Read Blog</a>
-                    </div>
-                    
-                    <div class="home-card">
-                        <h3>Contact</h3>
-                        <p>Get in touch for collaborations, speaking opportunities, or academic inquiries.</p>
-                        <a href="contact.html" class="card-link">Get in Touch</a>
-                    </div>
+        <main>
+            <section>
+                <h2>Research</h2>
+                <div>
+                    <p>I work on combining learning and reasoning. My background is in constraint programming and combinatorial optimization, which I have been linking with machine learning since the early 2000s. My current work is on graph neural networks and transformers, and on how learned models can handle structured problems.</p>
+                    <p>I am co-editor-in-chief of the <cite>International Journal on Artificial Intelligence Tools</cite> (World Scientific).</p>
                 </div>
-            </div>
-        </section>
-    </main>
+            </section>
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Arnaud Lallouet. All rights reserved.</p>
-        </div>
-    </footer>
+            <section>
+                <h2>Selected papers</h2>
+                <div>
+                    <h3>Learning and constraints</h3>
+                    <ul class="papers">
+                        <li>
+                            <a href="https://doi.org/10.1109/ictai56018.2022.00185">A Deep Reinforcement Learning Heuristic for SAT based on Antagonist Graph Neural Networks</a>
+                            <span>T.&nbsp;Fournier, A.&nbsp;Lallouet, T.&nbsp;Cropsal, G.&nbsp;Glorian, A.&nbsp;Papadopoulos, A.&nbsp;Petitet, G.&nbsp;Perez, S.&nbsp;Sekar, W.&nbsp;Suijlen</span>
+                            <span>ICTAI 2022</span>
+                        </li>
+                        <li>
+                            <a href="https://arxiv.org/abs/2112.01088">Constrained Machine Learning: The Bagel Framework</a>
+                            <span>G.&nbsp;Perez, S.&nbsp;Ament, C.&nbsp;P.&nbsp;Gomes, A.&nbsp;Lallouet</span>
+                            <span>arXiv 2021</span>
+                        </li>
+                        <li>
+                            <a href="https://doi.org/10.1142/s0218213007003503">Building Consistencies for Partially Defined Constraints with Decision Trees and Neural Networks</a>
+                            <span>A.&nbsp;Lallouet, A.&nbsp;Legtchenko</span>
+                            <span>IJAIT 2007</span>
+                        </li>
+                    </ul>
+                    <h3>Constraint solving</h3>
+                    <ul class="papers">
+                        <li>
+                            <a href="https://doi.org/10.1109/ictai62512.2024.00011">Lazy ad hoc Explanations for the Sum Constraint</a>
+                            <span>S.&nbsp;Sekar, G.&nbsp;Glorian, W.&nbsp;Suijlen, É.&nbsp;Monfroy, A.&nbsp;Lallouet</span>
+                            <span>ICTAI 2024</span>
+                        </li>
+                        <li>
+                            <a href="https://doi.org/10.1609/aaai.v37i4.25523">Generalized Confidence Constraints</a>
+                            <span>G.&nbsp;Perez, S.&nbsp;Malalel, G.&nbsp;Glorian, V.&nbsp;Jung, A.&nbsp;Papadopoulos, M.&nbsp;Pelleau, W.&nbsp;Suijlen, J.-C.&nbsp;Régin, A.&nbsp;Lallouet</span>
+                            <span>AAAI 2023</span>
+                        </li>
+                        <li>
+                            <a href="https://doi.org/10.4230/LIPIcs.CP.2023.29">Distribution Optimization in Constraint Programming</a>
+                            <span>G.&nbsp;Perez, G.&nbsp;Glorian, W.&nbsp;Suijlen, A.&nbsp;Lallouet</span>
+                            <span>CP 2023</span>
+                        </li>
+                    </ul>
+                    <h3>Games and quantified constraints</h3>
+                    <ul class="papers">
+                        <li>
+                            <a href="https://doi.org/10.1007/s10601-019-09303-z">Constraint Games for stable and optimal allocation of demands in SDN</a>
+                            <span>A.&nbsp;Palmieri, A.&nbsp;Lallouet, L.&nbsp;Pons</span>
+                            <span>Constraints 2019</span>
+                        </li>
+                        <li>
+                            <a href="https://doi.org/10.1007/978-3-319-10428-7_8">A Complete Solver for Constraint Games</a>
+                            <span>T.-V.-A.&nbsp;Nguyen, A.&nbsp;Lallouet</span>
+                            <span>CP 2014</span>
+                        </li>
+                        <li>
+                            <a href="https://ijcai.org/Proceedings/07/Papers/004.pdf">QCSP Made Practical by Virtue of Restricted Quantification</a>
+                            <span>M.&nbsp;Benedetti, A.&nbsp;Lallouet, J.&nbsp;Vautard</span>
+                            <span>IJCAI 2007</span>
+                        </li>
+                    </ul>
+                    <p class="more"><a href="https://dblp.org/pid/53/3354.html">All publications on DBLP</a></p>
+                </div>
+            </section>
 
-    <script src="script.js"></script>
+            <section>
+                <h2>Elsewhere</h2>
+                <ul class="links">
+                    <li><a href="https://scholar.google.com/citations?user=sbAsRcsAAAAJ">Google Scholar</a></li>
+                    <li><a href="https://orcid.org/0000-0002-4318-356X">ORCID</a></li>
+                    <li><a href="https://www.linkedin.com/in/arnaud-lallouet-59944011/">LinkedIn</a></li>
+                    <li><a href="https://github.com/arnaudlallouet">GitHub</a></li>
+                </ul>
+            </section>
+        </main>
+    </div>
 </body>
 </html>
